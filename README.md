@@ -21,9 +21,6 @@ Tableau, Microsoft Excel
 - [Add your top hiring or headcount finding]
 - [Add your top salary finding]
 
-## Dashboard Preview
-![Dashboard](dashboard.png)
-
 ## How to Use
 1. Download the `.twbx` file.
 2. Open it in Tableau Desktop or Tableau Public.
